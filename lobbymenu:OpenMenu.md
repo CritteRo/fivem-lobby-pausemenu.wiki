@@ -6,7 +6,5 @@ Opens the specified menu.
 ## Usage: `TriggerEvent('lobbymenu:OpenMenu', _id, _blurredBackground)`
 
 ## Params:
-* `test` :: 
-
-## Notes:
-* 
+* `_id` :: Existing menu ID that you want to open.
+* `_blurredBackground` :: Toggle wether or not you want to blur the background. Bool.
