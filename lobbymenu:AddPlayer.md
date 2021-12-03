@@ -3,7 +3,7 @@ Adds a player row to the playerlist column.
 
 ## Type: Event Trigger
 
-## Usage: `TriggerEvent('lobbymenu:AddPlayer', _id, _name, _crew, _status, _icon, _rank, _isOnline, _rowColor, _statusColor)`
+## Usage: `TriggerEvent('lobbymenu:AddPlayer', _id, _name, _crew, _status, _icon, _rank, _isOnline, _rowColor, _statusColor, _showColorOnLeftBar)`
 
 ## Params:
 * `_id` :: Existing menu ID that you want to add the player to.
@@ -15,6 +15,7 @@ Adds a player row to the playerlist column.
 * `_isOnline` :: Toggle player network status. Online will show normal, Offline will show the player grayed out. Bool.
 * `_rowColor` :: Player row color ID. Integer.
 * `_statusColor` :: Player status background color ID. Integer.
+* `_showColorOnLeftBar` :: If 'true', the small bar on the left side of the row will show in the color of the row, on false it will show white.
 
 ## Notes:
 * Please check the home wiki page for color IDs.
